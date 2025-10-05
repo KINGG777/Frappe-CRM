@@ -55,10 +55,11 @@ bench new-site crm
 bench get-app crm --branch main
 bench --site crm install-app crm
 bench use crm
+bench start
+Access CRM Only Using Your PublicIP:8000
 
 9. Start and configure production setup
 --------------------------------------------------
-bench start
 bench --site crm enable-scheduler
 bench --site crm set-maintenance-mode off
 sudo bench setup production kingg
